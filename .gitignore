@@ -1,0 +1,58 @@
+# API Discovery Results - May contain sensitive endpoint information
+*-results_*.json
+endpoint-discovery-results*.json
+options-discovery-results*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# PowerShell execution policy and profiles
+*.ps1xml
+profile.ps1
+
+# Environment and configuration files
+.env
+.env.local
+.env.*.local
+config.json
+settings.json
+
+# API keys and secrets (if any scripts are modified to include them)
+*api-key*
+*secret*
+*token*
+*credential*
+*password*
+
+# Test outputs that might contain sensitive data
+test-results/
+output/
+logs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Custom test configurations
+test-config.json
+custom-endpoints.txt
+target-urls.txt
